@@ -23,7 +23,7 @@ I specialize in building **"Golden Paths"** for developers. My work focuses on I
 | [**Azure VM Hosting Sandbox**](https://github.com/chinmaymjog/azure-vm-hosting-solution) | Hardened, zero-trust multi-tenant hosting cluster on Azure | Terraform · Ansible · Jenkins · Front Door |
 | [**Azure WordPress on AKS**](https://github.com/chinmaymjog/azure-wordpress-aks) ([infra](https://github.com/chinmaymjog/azure-wordpress-aks-infra)) | Containerized WordPress on AKS - Helm chart, layered Docker images & OIDC CI/CD, on a Terraform Hub-Spoke platform | Terraform · AKS · Helm · MySQL |
 | [**Azure RBAC Insight**](https://github.com/chinmaymjog/azure-rbac-insight) | Security Analysis & Visualization | Azure RBAC · Streamlit |
-| [**Shield**](https://github.com/chinmaymjog/shield-go) ([Homebrew tap](https://github.com/chinmaymjog/homebrew-shield)) | Local git pre-commit secret scanning (gitleaks + trufflehog), installed once per machine | gitleaks · trufflehog · Homebrew |
+| [**Sievehook**](https://github.com/chinmaymjog/sievehook) ([Homebrew tap](https://github.com/chinmaymjog/homebrew-tap)) | Local git pre-commit secret scanning (gitleaks + trufflehog), installed once per machine | gitleaks · trufflehog · Homebrew |
 
 ---
 
